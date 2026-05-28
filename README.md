@@ -148,39 +148,6 @@ The project includes:
 
 ---
 
-# How to Run the Project
-
-## Step 1 — Clone the Repository
-
-```bash
-git clone https://github.com/yourusername/safaricom-churn-prediction.git
-```
-
-## Step 2 — Navigate to the Project Folder
-
-```bash
-cd safaricom-churn-prediction
-```
-
-## Step 3 — Install Dependencies
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn
-```
-
-## Step 4 — Run the Project
-
-```bash
-python safaricom_churn_prediction.py
-```
-
-or open the Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
----
 
 # Project Structure
 
@@ -195,20 +162,6 @@ safaricom-churn-prediction/
 
 ---
 
-# Future Improvements
-
-Possible upgrades for the project:
-
-* XGBoost implementation
-* Hyperparameter tuning
-* SHAP Explainability
-* Streamlit deployment
-* Power BI Dashboard
-* Deep Learning models
-* Real telecom datasets
-* Customer segmentation clustering
-
----
 
 # Skills Demonstrated
 
